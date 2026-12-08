@@ -459,4 +459,4 @@ jobs:
       - name: Compilar
         working-directory: mod
         run: |
-          curl -fL -o gradle.zip https://services.gradle.org/
+          Verification: A última linha do editor termina exatamente em if-no-files-found: error.
